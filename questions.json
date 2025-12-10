@@ -1,0 +1,712 @@
+[
+  {
+    "id": 1,
+    "category": "coding",
+    "question": "What is the output of 2 + \"3\" in Java?",
+    "options": ["5", "23", "Error", "\"5\""],
+    "answer": "23"
+  },
+  {
+    "id": 2,
+    "category": "coding",
+    "question": "Which keyword is used to define a class in Java?",
+    "options": ["define", "class", "struct", "object"],
+    "answer": "class"
+  },
+  {
+    "id": 3,
+    "category": "coding",
+    "question": "Which of these is a valid Java identifier?",
+    "options": ["my-var", "myVar2", "2myVar", "void"],
+    "answer": "myVar2"
+  },
+  {
+    "id": 4,
+    "category": "coding",
+    "question": "What is the default value of an int variable in Java?",
+    "options": ["0", "1", "null", "undefined"],
+    "answer": "0"
+  },
+  {
+    "id": 5,
+    "category": "coding",
+    "question": "Which keyword is used to create an object in Java?",
+    "options": ["make", "create", "new", "object"],
+    "answer": "new"
+  },
+  {
+    "id": 6,
+    "category": "coding",
+    "question": "Which method is the entry point of a Java console application?",
+    "options": ["start()", "main()", "run()", "execute()"],
+    "answer": "main()"
+  },
+  {
+    "id": 7,
+    "category": "coding",
+    "question": "Which keyword is used to inherit a class in Java?",
+    "options": ["implement", "extends", "inherits", "super"],
+    "answer": "extends"
+  },
+  {
+    "id": 8,
+    "category": "coding",
+    "question": "Which keyword is used to implement an interface?",
+    "options": ["inherit", "extends", "implements", "using"],
+    "answer": "implements"
+  },
+  {
+    "id": 9,
+    "category": "coding",
+    "question": "Which of these is not a primitive type in Java?",
+    "options": ["int", "double", "String", "boolean"],
+    "answer": "String"
+  },
+  {
+    "id": 10,
+    "category": "coding",
+    "question": "What is the size of int in Java?",
+    "options": ["8 bits", "16 bits", "32 bits", "64 bits"],
+    "answer": "32 bits"
+  },
+  {
+    "id": 11,
+    "category": "coding",
+    "question": "Which operator is used for equality comparison in Java?",
+    "options": ["=", "==", "===", "equals"],
+    "answer": "=="
+  },
+  {
+    "id": 12,
+    "category": "coding",
+    "question": "Which package is imported by default in every Java program?",
+    "options": ["java.io", "java.util", "java.lang", "java.net"],
+    "answer": "java.lang"
+  },
+  {
+    "id": 13,
+    "category": "coding",
+    "question": "What is the output of 10 / 3 using int in Java?",
+    "options": ["3.33", "3", "4", "Error"],
+    "answer": "3"
+  },
+  {
+    "id": 14,
+    "category": "coding",
+    "question": "Which keyword is used to stop a loop in Java?",
+    "options": ["exit", "stop", "break", "halt"],
+    "answer": "break"
+  },
+  {
+    "id": 15,
+    "category": "coding",
+    "question": "Which keyword is used to skip the current iteration of a loop?",
+    "options": ["break", "continue", "skip", "next"],
+    "answer": "continue"
+  },
+  {
+    "id": 16,
+    "category": "coding",
+    "question": "Which access modifier makes a member visible only within its own class?",
+    "options": ["public", "private", "protected", "default"],
+    "answer": "private"
+  },
+  {
+    "id": 17,
+    "category": "coding",
+    "question": "Which access modifier allows visibility everywhere?",
+    "options": ["public", "private", "protected", "default"],
+    "answer": "public"
+  },
+  {
+    "id": 18,
+    "category": "coding",
+    "question": "Which keyword is used to refer to the current object in Java?",
+    "options": ["self", "this", "current", "me"],
+    "answer": "this"
+  },
+  {
+    "id": 19,
+    "category": "coding",
+    "question": "Which keyword is used to call the constructor of the superclass?",
+    "options": ["parent", "base", "super", "this"],
+    "answer": "super"
+  },
+  {
+    "id": 20,
+    "category": "coding",
+    "question": "Which of the following is used to handle exceptions in Java?",
+    "options": ["try-catch", "if-else", "for-while", "switch-case"],
+    "answer": "try-catch"
+  },
+  {
+    "id": 21,
+    "category": "coding",
+    "question": "Which exception is a checked exception?",
+    "options": ["NullPointerException", "ArrayIndexOutOfBoundsException", "IOException", "ArithmeticException"],
+    "answer": "IOException"
+  },
+  {
+    "id": 22,
+    "category": "coding",
+    "question": "Which keyword is used to define a constant variable in Java?",
+    "options": ["const", "static", "final", "constant"],
+    "answer": "final"
+  },
+  {
+    "id": 23,
+    "category": "coding",
+    "question": "Which of these is the correct way to declare a main method?",
+    "options": [
+      "public static void main(String args[])",
+      "public void main(String args[])",
+      "static public main(String[] args)",
+      "void main()"
+    ],
+    "answer": "public static void main(String args[])"
+  },
+  {
+    "id": 24,
+    "category": "coding",
+    "question": "What is the default value of a boolean field in Java?",
+    "options": ["true", "false", "0", "null"],
+    "answer": "false"
+  },
+  {
+    "id": 25,
+    "category": "coding",
+    "question": "Which of these is used to read input from the console in Java?",
+    "options": ["Scanner", "Reader", "Input", "System.in.readLine"],
+    "answer": "Scanner"
+  },
+  {
+    "id": 26,
+    "category": "coding",
+    "question": "Which operator is used for logical AND in Java?",
+    "options": ["&", "&&", "|", "||"],
+    "answer": "&&"
+  },
+  {
+    "id": 27,
+    "category": "coding",
+    "question": "Which operator is used for logical OR in Java?",
+    "options": ["|", "||", "&", "&&"],
+    "answer": "||"
+  },
+  {
+    "id": 28,
+    "category": "coding",
+    "question": "What is the result type of 5 / 2 when both operands are int in Java?",
+    "options": ["int", "double", "float", "long"],
+    "answer": "int"
+  },
+  {
+    "id": 29,
+    "category": "coding",
+    "question": "Which collection class does not allow duplicate elements?",
+    "options": ["ArrayList", "LinkedList", "HashSet", "Vector"],
+    "answer": "HashSet"
+  },
+  {
+    "id": 30,
+    "category": "coding",
+    "question": "Which interface is used for implementing a list in Java?",
+    "options": ["Collection", "List", "Set", "Map"],
+    "answer": "List"
+  },
+  {
+    "id": 31,
+    "category": "coding",
+    "question": "Which data type is used to store a single 16-bit Unicode character?",
+    "options": ["byte", "char", "String", "short"],
+    "answer": "char"
+  },
+  {
+    "id": 32,
+    "category": "coding",
+    "question": "Which of the following is the correct way to declare an array of int?",
+    "options": ["int[] a;", "int a[];", "int a[] = new int[5];", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "id": 33,
+    "category": "coding",
+    "question": "Which of these can be used to stop JVM explicitly?",
+    "options": ["System.exit()", "System.stop()", "JVM.exit()", "Runtime.stop()"],
+    "answer": "System.exit()"
+  },
+  {
+    "id": 34,
+    "category": "coding",
+    "question": "Which keyword prevents a class from being subclassed?",
+    "options": ["static", "final", "private", "abstract"],
+    "answer": "final"
+  },
+  {
+    "id": 35,
+    "category": "coding",
+    "question": "Which keyword prevents a method from being overridden?",
+    "options": ["static", "final", "private", "abstract"],
+    "answer": "final"
+  },
+  {
+    "id": 36,
+    "category": "coding",
+    "question": "Which of these is used to create a thread by implementing an interface?",
+    "options": ["Runnable", "Threadable", "Callable", "Executor"],
+    "answer": "Runnable"
+  },
+  {
+    "id": 37,
+    "category": "coding",
+    "question": "Which method starts the execution of a thread?",
+    "options": ["run()", "start()", "execute()", "begin()"],
+    "answer": "start()"
+  },
+  {
+    "id": 38,
+    "category": "coding",
+    "question": "Which keyword is used to define an abstract method?",
+    "options": ["virtual", "abstract", "interface", "override"],
+    "answer": "abstract"
+  },
+  {
+    "id": 39,
+    "category": "coding",
+    "question": "Which of these is not an OOP concept in Java?",
+    "options": ["Encapsulation", "Inheritance", "Polymorphism", "Compilation"],
+    "answer": "Compilation"
+  },
+  {
+    "id": 40,
+    "category": "coding",
+    "question": "Which keyword is used to define an interface in Java?",
+    "options": ["interface", "implements", "protocol", "contract"],
+    "answer": "interface"
+  },
+  {
+    "id": 41,
+    "category": "coding",
+    "question": "What is the output type of Math.random() in Java?",
+    "options": ["int", "double", "float", "long"],
+    "answer": "double"
+  },
+  {
+    "id": 42,
+    "category": "coding",
+    "question": "Which method is used to compare two strings for content equality?",
+    "options": ["==", "equals()", "compare()", "match()"],
+    "answer": "equals()"
+  },
+  {
+    "id": 43,
+    "category": "coding",
+    "question": "What will be the output type of 5 + 5.0 in Java?",
+    "options": ["int", "double", "float", "long"],
+    "answer": "double"
+  },
+  {
+    "id": 44,
+    "category": "coding",
+    "question": "Which of these defines a constructor correctly?",
+    "options": [
+      "public void MyClass()",
+      "public MyClass()",
+      "void MyClass()",
+      "static MyClass()"
+    ],
+    "answer": "public MyClass()"
+  },
+  {
+    "id": 45,
+    "category": "coding",
+    "question": "What is the maximum value of a byte in Java?",
+    "options": ["127", "255", "128", "256"],
+    "answer": "127"
+  },
+  {
+    "id": 46,
+    "category": "coding",
+    "question": "Which of these is used to store key-value pairs?",
+    "options": ["List", "Set", "Map", "Queue"],
+    "answer": "Map"
+  },
+  {
+    "id": 47,
+    "category": "coding",
+    "question": "Which exception is thrown when dividing an int by zero?",
+    "options": ["IOException", "ArithmeticException", "NullPointerException", "RuntimeException"],
+    "answer": "ArithmeticException"
+  },
+  {
+    "id": 48,
+    "category": "coding",
+    "question": "Which of the following is a wrapper class in Java?",
+    "options": ["int", "Integer", "char", "float"],
+    "answer": "Integer"
+  },
+  {
+    "id": 49,
+    "category": "coding",
+    "question": "Which method is used to get the length of a String?",
+    "options": ["size()", "length()", "count()", "getSize()"],
+    "answer": "length()"
+  },
+  {
+    "id": 50,
+    "category": "coding",
+    "question": "What is the default value of an object reference field?",
+    "options": ["0", "false", "null", "empty"],
+    "answer": "null"
+  },
+  {
+    "id": 51,
+    "category": "aptitude",
+    "question": "If 3x = 21, what is x?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7"
+  },
+  {
+    "id": 52,
+    "category": "aptitude",
+    "question": "What is 15% of 200?",
+    "options": ["20", "25", "30", "40"],
+    "answer": "30"
+  },
+  {
+    "id": 53,
+    "category": "aptitude",
+    "question": "If 8x - 4 = 28, what is x?",
+    "options": ["3", "4", "5", "6"],
+    "answer": "4"
+  },
+  {
+    "id": 54,
+    "category": "aptitude",
+    "question": "A car travels 120 km in 3 hours. What is its speed in km/h?",
+    "options": ["30", "40", "50", "60"],
+    "answer": "40"
+  },
+  {
+    "id": 55,
+    "category": "aptitude",
+    "question": "If a:b = 3:4 and b:c = 2:5, what is a:c?",
+    "options": ["3:10", "6:20", "6:5", "3:5"],
+    "answer": "3:10"
+  },
+  {
+    "id": 56,
+    "category": "aptitude",
+    "question": "What is 25% of 80?",
+    "options": ["10", "15", "20", "25"],
+    "answer": "20"
+  },
+  {
+    "id": 57,
+    "category": "aptitude",
+    "question": "If 4x + 8 = 0, what is x?",
+    "options": ["-2", "2", "-4", "4"],
+    "answer": "-2"
+  },
+  {
+    "id": 58,
+    "category": "aptitude",
+    "question": "A train travels at 50 km/h for 2 hours. How far does it travel?",
+    "options": ["50 km", "75 km", "100 km", "150 km"],
+    "answer": "100 km"
+  },
+  {
+    "id": 59,
+    "category": "aptitude",
+    "question": "What is 30% of 90?",
+    "options": ["20", "25", "27", "30"],
+    "answer": "27"
+  },
+  {
+    "id": 60,
+    "category": "aptitude",
+    "question": "If a shopkeeper buys an item for 160 and sells it for 200, what is the profit percentage?",
+    "options": ["20%", "25%", "30%", "40%"],
+    "answer": "25%"
+  },
+  {
+    "id": 61,
+    "category": "aptitude",
+    "question": "A man walks 4 km north and then 3 km east. What is the straight-line distance from the starting point?",
+    "options": ["5 km", "6 km", "7 km", "4 km"],
+    "answer": "5 km"
+  },
+  {
+    "id": 62,
+    "category": "aptitude",
+    "question": "What is the simple interest on 1000 at 10% per annum for 2 years?",
+    "options": ["100", "150", "200", "250"],
+    "answer": "200"
+  },
+  {
+    "id": 63,
+    "category": "aptitude",
+    "question": "If the selling price is 300 and the cost price is 240, what is the profit?",
+    "options": ["40", "50", "60", "70"],
+    "answer": "60"
+  },
+  {
+    "id": 64,
+    "category": "aptitude",
+    "question": "What is the average of 10, 20, and 30?",
+    "options": ["15", "20", "25", "30"],
+    "answer": "20"
+  },
+  {
+    "id": 65,
+    "category": "aptitude",
+    "question": "If 5 pencils cost 25, what is the cost of 8 pencils?",
+    "options": ["35", "40", "45", "50"],
+    "answer": "40"
+  },
+  {
+    "id": 66,
+    "category": "aptitude",
+    "question": "What is 3/5 of 200?",
+    "options": ["80", "100", "120", "140"],
+    "answer": "120"
+  },
+  {
+    "id": 67,
+    "category": "aptitude",
+    "question": "If 2x + 3 = 15, what is x?",
+    "options": ["4", "5", "6", "7"],
+    "answer": "6"
+  },
+  {
+    "id": 68,
+    "category": "aptitude",
+    "question": "A person spends 30% of 1000 on rent. How much is left?",
+    "options": ["600", "650", "700", "750"],
+    "answer": "700"
+  },
+  {
+    "id": 69,
+    "category": "aptitude",
+    "question": "What is the ratio of 4:6 in simplest form?",
+    "options": ["2:3", "3:4", "1:2", "4:3"],
+    "answer": "2:3"
+  },
+  {
+    "id": 70,
+    "category": "aptitude",
+    "question": "If a number is reduced by 20% and becomes 80, what was the original number?",
+    "options": ["80", "90", "96", "100"],
+    "answer": "100"
+  },
+  {
+    "id": 71,
+    "category": "aptitude",
+    "question": "A train travels 90 km at 30 km/h. How long does it take?",
+    "options": ["2 hours", "3 hours", "4 hours", "5 hours"],
+    "answer": "3 hours"
+  },
+  {
+    "id": 72,
+    "category": "aptitude",
+    "question": "What is 40% of 250?",
+    "options": ["80", "90", "100", "120"],
+    "answer": "100"
+  },
+  {
+    "id": 73,
+    "category": "aptitude",
+    "question": "If a:b = 5:7 and b:c = 3:4, what is a:c?",
+    "options": ["15:28", "5:4", "7:4", "3:7"],
+    "answer": "15:28"
+  },
+  {
+    "id": 74,
+    "category": "aptitude",
+    "question": "What is the sum of the angles in a triangle?",
+    "options": ["90°", "120°", "180°", "270°"],
+    "answer": "180°"
+  },
+  {
+    "id": 75,
+    "category": "aptitude",
+    "question": "If the cost price is 400 and the profit is 10%, what is the selling price?",
+    "options": ["410", "420", "440", "450"],
+    "answer": "440"
+  },
+  {
+    "id": 76,
+    "category": "aptitude",
+    "question": "What is 2/3 of 150?",
+    "options": ["80", "90", "100", "110"],
+    "answer": "100"
+  },
+  {
+    "id": 77,
+    "category": "aptitude",
+    "question": "If 6x = 54, what is x?",
+    "options": ["7", "8", "9", "10"],
+    "answer": "9"
+  },
+  {
+    "id": 78,
+    "category": "aptitude",
+    "question": "A man earns 25000 per month and spends 60%. How much does he save?",
+    "options": ["8000", "9000", "10000", "11000"],
+    "answer": "10000"
+  },
+  {
+    "id": 79,
+    "category": "aptitude",
+    "question": "What is 10% of 450?",
+    "options": ["35", "40", "45", "50"],
+    "answer": "45"
+  },
+  {
+    "id": 80,
+    "category": "aptitude",
+    "question": "If a rectangle has length 10 and breadth 5, what is its area?",
+    "options": ["10", "15", "20", "50"],
+    "answer": "50"
+  },
+  {
+    "id": 81,
+    "category": "aptitude",
+    "question": "What is the perimeter of a square with side 6?",
+    "options": ["12", "18", "24", "36"],
+    "answer": "24"
+  },
+  {
+    "id": 82,
+    "category": "aptitude",
+    "question": "If 3/4 of a number is 60, what is the number?",
+    "options": ["60", "70", "80", "90"],
+    "answer": "80"
+  },
+  {
+    "id": 83,
+    "category": "aptitude",
+    "question": "What is the average of 5, 15, 25, and 35?",
+    "options": ["15", "20", "22.5", "25"],
+    "answer": "20"
+  },
+  {
+    "id": 84,
+    "category": "aptitude",
+    "question": "A shopkeeper offers 10% discount on 500. What is the selling price?",
+    "options": ["450", "460", "470", "480"],
+    "answer": "450"
+  },
+  {
+    "id": 85,
+    "category": "aptitude",
+    "question": "If 8 notebooks cost 96, what is the cost of 5 notebooks?",
+    "options": ["50", "55", "60", "65"],
+    "answer": "60"
+  },
+  {
+    "id": 86,
+    "category": "aptitude",
+    "question": "What is 35% of 200?",
+    "options": ["60", "65", "70", "75"],
+    "answer": "70"
+  },
+  {
+    "id": 87,
+    "category": "aptitude",
+    "question": "If 12x = 144, what is x?",
+    "options": ["10", "11", "12", "13"],
+    "answer": "12"
+  },
+  {
+    "id": 88,
+    "category": "aptitude",
+    "question": "A car travels 180 km in 4 hours. What is its speed?",
+    "options": ["40 km/h", "45 km/h", "50 km/h", "60 km/h"],
+    "answer": "45 km/h"
+  },
+  {
+    "id": 89,
+    "category": "aptitude",
+    "question": "What is the ratio of 12:18 in simplest form?",
+    "options": ["2:3", "3:2", "4:5", "5:6"],
+    "answer": "2:3"
+  },
+  {
+    "id": 90,
+    "category": "aptitude",
+    "question": "What is the simple interest on 2000 at 5% per annum for 3 years?",
+    "options": ["200", "250", "300", "350"],
+    "answer": "300"
+  },
+  {
+    "id": 91,
+    "category": "aptitude",
+    "question": "If the cost price is 500 and the loss is 10%, what is the selling price?",
+    "options": ["450", "460", "470", "480"],
+    "answer": "450"
+  },
+  {
+    "id": 92,
+    "category": "aptitude",
+    "question": "What is 18% of 250?",
+    "options": ["40", "45", "50", "60"],
+    "answer": "45"
+  },
+  {
+    "id": 93,
+    "category": "aptitude",
+    "question": "If a number is increased by 25% and becomes 125, what was the original number?",
+    "options": ["90", "95", "100", "105"],
+    "answer": "100"
+  },
+  {
+    "id": 94,
+    "category": "aptitude",
+    "question": "A train covers 150 km at 50 km/h. How long does it take?",
+    "options": ["2 hours", "2.5 hours", "3 hours", "3.5 hours"],
+    "answer": "3 hours"
+  },
+  {
+    "id": 95,
+    "category": "aptitude",
+    "question": "What is the area of a triangle with base 10 and height 6?",
+    "options": ["20", "25", "30", "40"],
+    "answer": "30"
+  },
+  {
+    "id": 96,
+    "category": "aptitude",
+    "question": "If 5x - 10 = 15, what is x?",
+    "options": ["3", "4", "5", "6"],
+    "answer": "5"
+  },
+  {
+    "id": 97,
+    "category": "aptitude",
+    "question": "What is 12.5% of 160?",
+    "options": ["15", "18", "20", "25"],
+    "answer": "20"
+  },
+  {
+    "id": 98,
+    "category": "aptitude",
+    "question": "A man buys an article for 800 and sells it for 920. What is the profit percentage?",
+    "options": ["10%", "12%", "15%", "20%"],
+    "answer": "15%"
+  },
+  {
+    "id": 99,
+    "category": "aptitude",
+    "question": "If 2/7 of a number is 12, what is the number?",
+    "options": ["30", "36", "40", "42"],
+    "answer": "42"
+  },
+  {
+    "id": 100,
+    "category": "aptitude",
+    "question": "What is the average of 12, 16, 20, and 24?",
+    "options": ["16", "18", "20", "22"],
+    "answer": "18"
+  }
+]
